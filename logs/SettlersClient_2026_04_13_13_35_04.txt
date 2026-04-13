@@ -1,0 +1,69 @@
+﻿[root at 2026-04-13 13:35:04,336]: Archipelago (0.6.7) logging initialized on Windows-10-10.0.19045-SP0 process 35064 running Python 3.12.10 (frozen)
+[Client at 2026-04-13 13:35:04,385]: Calculated GDB path: C:\Users\Manuel\Documents\DIE SIEDLER - DEdK\Data\GDB.bin
+[kivy at 2026-04-13 13:35:04,413]: Kivy: v2.3.1
+[kivy at 2026-04-13 13:35:04,413]: Kivy: Installed at "F:\temparchi\Archipelago\build\exe.win-amd64-3.12\lib\library.zip\kivy\__init__.pyc"
+[kivy at 2026-04-13 13:35:04,413]: Python: v3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]
+[kivy at 2026-04-13 13:35:04,413]: Python: Interpreter at "F:\temparchi\Archipelago\build\exe.win-amd64-3.12\ArchipelagoSettlersHeritageOfKingsClient.exe"
+[kivy at 2026-04-13 13:35:04,429]: Audio: Providers: audio_sdl2 (audio_ffpyplayer ignored)
+[kivy at 2026-04-13 13:35:04,470]: KivyMD: 2.0.1.dev0, git-5ff9d0d, 2025-04-17 (installed at "F:\temparchi\Archipelago\build\exe.win-amd64-3.12\lib\kivymd\__init__.pyc")
+[kivy at 2026-04-13 13:35:04,472]: Factory: 195 symbols loaded
+[kivy at 2026-04-13 13:35:04,496]: Image: Providers: img_tex, img_dds, img_sdl2 (img_pil, img_ffpyplayer ignored)
+[kivy at 2026-04-13 13:35:04,509]: Text: Provider: sdl2
+[kivy at 2026-04-13 13:35:04,617]: Window: Provider: sdl2
+[kivy at 2026-04-13 13:35:05,117]: GL: Using the "OpenGL" graphics system
+[kivy at 2026-04-13 13:35:05,118]: GL: GLEW initialization succeeded
+[kivy at 2026-04-13 13:35:05,119]: GL: Backend used <glew>
+[kivy at 2026-04-13 13:35:05,119]: GL: OpenGL version <b'4.6.0 NVIDIA 560.94'>
+[kivy at 2026-04-13 13:35:05,119]: GL: OpenGL vendor <b'NVIDIA Corporation'>
+[kivy at 2026-04-13 13:35:05,119]: GL: OpenGL renderer <b'NVIDIA GeForce RTX 4070 Ti/PCIe/SSE2'>
+[kivy at 2026-04-13 13:35:05,119]: GL: OpenGL parsed version: 4, 6
+[kivy at 2026-04-13 13:35:05,119]: GL: Shading version <b'4.60 NVIDIA'>
+[kivy at 2026-04-13 13:35:05,119]: GL: Texture max size <32768>
+[kivy at 2026-04-13 13:35:05,119]: GL: Texture max units <32>
+[kivy at 2026-04-13 13:35:05,266]: Window: auto add sdl2 input provider
+[kivy at 2026-04-13 13:35:05,267]: Window: virtual keyboard not allowed, single mode, not docked
+[kivy at 2026-04-13 13:35:05,278]: Clipboard: Provider: winctypes
+[Client at 2026-04-13 13:35:05,457]: Please connect to an Archipelago server.
+[kivy at 2026-04-13 13:35:05,521]: GL: NPOT texture support is available
+[Client at 2026-04-13 13:35:05,605]: /help 
+    Returns the help listing
+/license 
+    Returns the licensing information
+/exit 
+    Close connections and client
+/connect [address] 
+    Connect to a MultiWorld Server
+/disconnect 
+    Disconnect from a MultiWorld Server
+/received 
+    List all received items
+/missing [filter_text] 
+    List all missing location checks, from your local game state.
+    Can be given text, which will be used as filter.
+/items 
+    List all item names for the currently running game.
+/locations 
+    List all location names for the currently running game.
+/item_groups [key] 
+    List all item group names for the currently running game.
+    
+    :param key: Which item group to filter to. Will log all groups if empty.
+/location_groups [key] 
+    List all location group names for the currently running game.
+    
+    :param key: Which item group to filter to. Will log all groups if empty.
+/ready 
+    Send ready status to server.
+/game 
+    Check Game Connection State
+/game_path args 
+    Set or display the game installation path and GDB path
+    
+    Usage:
+        /game_path                    - Display current paths
+        /game_path <path>             - Set game installation path
+/toggle_msgs 
+    Toggle displaying messages in the game
+
+[kivy at 2026-04-13 13:35:05,721]: Base: Start application main loop
+[kivy at 2026-04-13 13:35:11,623]: Window: exiting mainloop and closing.

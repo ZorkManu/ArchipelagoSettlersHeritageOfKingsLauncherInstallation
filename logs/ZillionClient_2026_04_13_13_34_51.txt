@@ -1,0 +1,68 @@
+﻿[root at 2026-04-13 13:34:51,726]: Archipelago (0.6.7) logging initialized on Windows-10-10.0.19045-SP0 process 64244 running Python 3.12.10 (frozen)
+[kivy at 2026-04-13 13:34:51,767]: Kivy: v2.3.1
+[kivy at 2026-04-13 13:34:51,767]: Kivy: Installed at "F:\temparchi\Archipelago\build\exe.win-amd64-3.12\lib\library.zip\kivy\__init__.pyc"
+[kivy at 2026-04-13 13:34:51,767]: Python: v3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]
+[kivy at 2026-04-13 13:34:51,768]: Python: Interpreter at "F:\temparchi\Archipelago\build\exe.win-amd64-3.12\ArchipelagoZillionClient.exe"
+[kivy at 2026-04-13 13:34:52,071]: Audio: Providers: audio_sdl2 (audio_ffpyplayer ignored)
+[kivy at 2026-04-13 13:34:52,172]: KivyMD: 2.0.1.dev0, git-5ff9d0d, 2025-04-17 (installed at "F:\temparchi\Archipelago\build\exe.win-amd64-3.12\lib\kivymd\__init__.pyc")
+[kivy at 2026-04-13 13:34:52,180]: Factory: 195 symbols loaded
+[kivy at 2026-04-13 13:34:52,500]: Image: Providers: img_tex, img_dds, img_sdl2 (img_pil, img_ffpyplayer ignored)
+[kivy at 2026-04-13 13:34:52,872]: Text: Provider: sdl2
+[kivy at 2026-04-13 13:34:53,033]: Window: Provider: sdl2
+[kivy at 2026-04-13 13:34:54,195]: GL: Using the "OpenGL" graphics system
+[kivy at 2026-04-13 13:34:54,198]: GL: GLEW initialization succeeded
+[kivy at 2026-04-13 13:34:54,198]: GL: Backend used <glew>
+[kivy at 2026-04-13 13:34:54,198]: GL: OpenGL version <b'4.6.0 NVIDIA 560.94'>
+[kivy at 2026-04-13 13:34:54,198]: GL: OpenGL vendor <b'NVIDIA Corporation'>
+[kivy at 2026-04-13 13:34:54,199]: GL: OpenGL renderer <b'NVIDIA GeForce RTX 4070 Ti/PCIe/SSE2'>
+[kivy at 2026-04-13 13:34:54,199]: GL: OpenGL parsed version: 4, 6
+[kivy at 2026-04-13 13:34:54,199]: GL: Shading version <b'4.60 NVIDIA'>
+[kivy at 2026-04-13 13:34:54,199]: GL: Texture max size <32768>
+[kivy at 2026-04-13 13:34:54,199]: GL: Texture max units <32>
+[kivy at 2026-04-13 13:34:54,416]: Window: auto add sdl2 input provider
+[kivy at 2026-04-13 13:34:54,419]: Window: virtual keyboard not allowed, single mode, not docked
+[kivy at 2026-04-13 13:34:54,481]: Clipboard: Provider: winctypes
+[Client at 2026-04-13 13:34:55,116]: Please connect to an Archipelago server.
+[kivy at 2026-04-13 13:34:55,182]: GL: NPOT texture support is available
+[Client at 2026-04-13 13:34:55,314]: /help 
+    Returns the help listing
+/license 
+    Returns the licensing information
+/exit 
+    Close connections and client
+/connect [address] 
+    Connect to a MultiWorld Server
+/disconnect 
+    Disconnect from a MultiWorld Server
+/received 
+    List all received items
+/missing [filter_text] 
+    List all missing location checks, from your local game state.
+    Can be given text, which will be used as filter.
+/items 
+    List all item names for the currently running game.
+/locations 
+    List all location names for the currently running game.
+/item_groups [key] 
+    List all item group names for the currently running game.
+    
+    :param key: Which item group to filter to. Will log all groups if empty.
+/location_groups [key] 
+    List all location group names for the currently running game.
+    
+    :param key: Which item group to filter to. Will log all groups if empty.
+/ready 
+    Send ready status to server.
+/sms 
+    Tell the client that Zillion is running in RetroArch. 
+/map 
+    Toggle view of the map tracker. 
+
+[kivy at 2026-04-13 13:34:55,318]: GL: Unpack subimage support is available
+[kivy at 2026-04-13 13:34:55,332]: Base: Start application main loop
+[Client at 2026-04-13 13:34:55,332]: started zillion sync task
+[Client at 2026-04-13 13:34:55,332]: Start Zillion in RetroArch, then use the /sms command to connect to it.
+[kivy at 2026-04-13 13:34:57,595]: Window: exiting mainloop and closing.
+[Client at 2026-04-13 13:34:57,595]: waiting for sync task to end
+[Client at 2026-04-13 13:34:57,596]: zillion sync task ending
+[Client at 2026-04-13 13:34:57,596]: sync task ended
